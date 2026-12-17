@@ -4,134 +4,73 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
-        *{
-            box-sizing: border-box;
-        }
-        html{
-            scroll-behavior: smooth;
-        }
-        a{
-            font-weight: 500;
-            letter-spacing: 0.5px;
-        }
-        section{
-            margin-bottom: 60px;
-        }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        a { font-weight: 500; letter-spacing: 0.5px; }
         body {
-           margin: 0;
-           padding: 0;
-           font-family: 'Poppins', sans-serif;
-           background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
-           background-attachment: fixed;
-           color: white;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            background-attachment: fixed;
+            color: white;
         }
         .container {
             width: 85%;
             max-width: 1100px;
             margin: 50px auto;
             padding: 40px;
-
         }
-        h1 {
-            font-size: 56px;
-            font-weight: 700;
-            margin-bottom: 12px;
-        }
-        h2 {
-            font-size: 24px;
-            font-weight: 400;
-            color: #d7d7e8;
-            margin-bottom: 22px;
-        }
-        p {
-            line-height: 1.6;
-            color: #e0e0e0;
-        }
-        section {
-            margin-bottom: 50px;
-        }
-        h3 {
-            font-size: 22px;
-            margin-bottom: 15px;
-            position: relative;
-        }
+        h1 { font-size: 56px; font-weight: 700; margin-bottom: 12px; }
+        h2 { font-size: 24px; font-weight: 400; color: #d7d7e8; margin-bottom: 22px; }
+        p { line-height: 1.6; color: #e0e0e0; }
+        section { margin-bottom: 50px; scroll-margin-top: 90px; }
+        h3 { font-size: 22px; margin-bottom: 15px; position: relative; }
         h3::after {
             content: "";
             display: block;
             width: 60px;
-            height: 3px;margin-top: 8px;border-radius: 10px;background: linear-gradient(90deg, #00e5ff, #8a2be2);
+            height: 3px;
+            margin-top: 8px;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #00e5ff, #8a2be2);
         }
-        .container:hover{
-        transform: translateY(-5px);
-        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);transition: 0.3s ease;
-        } 
-        .container {
-            transition: 0.3s ease;
-        } 
-        .skills-box {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 15px;
-            margin-top: 20px;
-            justify-content: flex-start;
-        }
+        .skills-box { display: flex; flex-wrap: wrap; gap: 15px; margin-top: 20px; }
         .skills-box span {
             display: inline-block;
             padding: 12px 20px;
-            background:rgba(255, 255, 255, 0.06);
+            background: rgba(255, 255, 255, 0.06);
             border: 1px solid rgba(255, 255, 255, 0.2);
             border-radius: 30px;
             color: #eaeaff;
             font-size: 14px;
             transition: 0.3s ease;
         }
-        .skills-box span:hover{
+        .skills-box span:hover {
             transform: translateY(-3px) scale(1.05);
-            background: linear-gradient(45deg, #00e5ff,#8a2be2);
+            background: linear-gradient(45deg, #00e5ff, #8a2be2);
             color: white;
             box-shadow: 0 5px 20px rgba(138, 43, 226, 0.5);
         }
-        .project-container{
-            display: flex;
-            gap: 20px;
-            flex-wrap: wrap;margin-top: 20px;
-        }
+        .project-container { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 20px; }
         .project-card {
-            flex: 1 1 250px;padding: 20px;border-radius: 16px;background: rgba(255, 255, 255, 0.06);border: 1px solid rgba(255, 255, 255, 0.15);transition: 0.3s;
-        }
-        .project-card:hover{
-            transform: translateY(-5px) scale(1.02);
-            background: rgba(255, 255, 255, 0.1);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.35);
-        }
-        .project-card h4 {
-            margin-bottom: 10px;
-            font-size: 18px;
-        }
-        .project-card p {
-            font-size: 14px;
-            color: #d0d0d0;
-        }
-        .project-links {
-            margin-top: 15px;
-        }
-        .project-links a {
-            text-decoration: none;
-            color: white;
-            border: 1px solid rgba(255, 255, 255, 0.3);
-            padding: 6px 12px;
-            margin-right: 10px;
-            border-radius: 20px;
-            font-size: 13px;
+            flex: 1 1 250px;
+            padding: 20px;
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.15);
             transition: 0.3s;
         }
-        .project-links a:hover {
-            background: white;
-            color: black;
+        .project-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            background: rgba(255, 255, 255, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
         }
+        .project-card h4 { margin-top: 0; margin-bottom: 10px; font-size: 18px; }
+        .project-card p { font-size: 14px; color: #d0d0d0; }
+        .project-card .tag { color: #00e5ff; font-size: 13px; margin-bottom: 0; }
         .hero {
             display: flex;
             justify-content: space-between;
@@ -139,9 +78,23 @@
             gap: 60px;
             flex-wrap: wrap;
         }
-        .hero-text {
-            flex: 1;
-            min-width: 250px;
+        .hero-text { flex: 1; min-width: 280px; max-width: 650px; }
+        .hero-text p { font-size: 16px; line-height: 1.8; color: #e6e6f0; }
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+        .hero-image::before {
+            content: "";
+            position: absolute;
+            width: 260px;
+            height: 320px;
+            background: linear-gradient(45deg, #00e5ff, #8a2be2);
+            border-radius: 25px;
+            filter: blur(20px);
+            z-index: 0;
         }
         .hero-image img {
             width: 240px;
@@ -153,41 +106,9 @@
             box-shadow: 0 0 25px rgba(138, 43, 226, 0.6);
             transition: 0.4s ease;
         }
-        .hero-image img:hover{
-            transform: scale(1.03) rotate(-1deg);
-        }
-        .hero-image{
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            position: relative
-        }
-        .hero-image::before{
-            content: "";
-            position: absolute;
-            width: 260px;
-            height: 320px;
-            background: linear-gradient(45 deg, #00e5ff, #8a2be2);
-            border-radius: 25px;
-            filter: blur(20px);
-            z-index: 0;
-        }
-        .hero-text{
-            flex: 1;
-            min-width: 280px;
-            max-width: 650px;
-        }
-        .hero-text p{
-            font-size: 16px;
-            line-height: 1.8;
-            color: #e6e6f0;
-        }
-        .contact-links {
-            display: flex;
-            gap: 15px;
-            flex-wrap: wrap;
-            margin-top: 20px;
-        }
+        .hero-image img:hover { transform: scale(1.03) rotate(-1deg); }
+        .hero-buttons { margin-top: 30px; }
+        .contact-links { display: flex; gap: 15px; flex-wrap: wrap; margin-top: 20px; }
         .contact-links a {
             text-decoration: none;
             color: white;
@@ -197,131 +118,21 @@
             border: 1px solid rgba(255, 255, 255, 0.18);
             transition: 0.3s ease;
         }
-        .contact-links a:hover {
-            transform: translateY(-3px);
-            background: rgba(255, 255, 255, 0.16);
-        }
-        @media (max-width: 768px) {
-            .container {
-                width: 90%;
-                padding: 25px;
-                margin: 20px auto;
-            }
-            .hero {
-                flex-direction: column-reverse;
-                text-align: center;
-                gap: 30px;
-            }
-            .hero-text {
-                max-width: 100%;
-            }
-            h1 {
-                font-size: 38px;
-            }
-            h2 {
-                font-size: 18px;
-            }
-            .hero-text p {
-                font-size: 15px;
-                line-height: 1.7;
-            }
-            .hero-image img {
-                width: 200px;
-                height: 250px;
-            }
-            .hero-image::before {
-                width: 220px;
-                height: 270px;
-            }
-            .project-container {
-                flex-direction: column;
-            }
-            .contact-links {
-                justify-content: center;
-            }
-            .skills-box {
-                justify-content: flex-start;
-            }
-        }
-        @media (max-width: 480px) {
-            h1 {
-                font-size: 30px;
-            }
-            h2 {
-                font-size: 16px;
-            }
-            .hero-text p {
-                font-size: 14px;
-            }
-            .hero-image img {
-                width: 170px;
-                height: 220px;
-            }
-            .hero-image::before {
-                width: 190px;
-                height: 240px;
-            }
-            .project-card {
-                padding: 15px;
-            }
-            .skills-box span {
-                padding: 8px 14px;
-                font-size: 13px;
-            }
-            .contact-links a {
-                padding: 8px 14px;
-                font-size: 13px;
-            }
-        }
-        .hidden {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: all 1s cubic-bezier(0.2,0.8,0.2,1);
-        }
-        .show {
-            opacity: 1;
-            transform: translateY(0);
-        }
-        .delay-1 {
-            transition-delay: 0.2s;
-        }
-        .delay-2 {
-            transition-delay: 0.4s;
-        }
-        .delay-3 {
-            transition-delay: 0.6s;
-        }
-        .delay-4 {
-            transition-delay: 0.8s;
-        }
+        .contact-links a:hover { transform: translateY(-3px); background: rgba(255, 255, 255, 0.16); }
         .navbar {
             position: sticky;
             top: 0;
             width: 100%;
             padding: 18px 60px;
             display: flex;
-            justify-content: space-between;
+            justify-content: center;
             align-items: center;
-            background: rgba(15,12,41,0.75);
+            background: rgba(15, 12, 41, 0.75);
             backdrop-filter: blur(12px);
-            border-bottom: 1px solid rgba(255,255,255,0.08);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
             z-index: 1000;
         }
-        .logo {
-            font-size: 22px;
-            font-weight: 700;
-            color: white;
-            letter-spacing: 1px;
-            transition: 0.3s ease;
-        }
-        .logo:hover{
-            color: #00e5ff;
-            text-shadow: 0 0 15px rgba(0,229,255,0.6);
-        }
-        .nav-links {
-            display: flex;
-            gap: 25px;
-        }
+        .nav-links { display: flex; gap: 25px; }
         .nav-links a {
             text-decoration: none;
             color: #d7d7e8;
@@ -329,7 +140,7 @@
             position: relative;
             transition: 0.3s;
         }
-        .nav-links a::after{
+        .nav-links a::after {
             content: "";
             position: absolute;
             left: 0;
@@ -338,112 +149,172 @@
             height: 2px;
             background: #00e5ff;
             transition: 0.3s ease;
-        }        
-        .nav-links a:hover {
-            color: #00e5ff;
         }
-        .nav-links a:hover::after{
-            width: 100%;
-        }
-        .hero-buttons {
-            margin-top: 30px;
-        }
-        .footer{
+        .nav-links a:hover { color: #00e5ff; }
+        .nav-links a:hover::after { width: 100%; }
+        .footer {
             text-align: center;
             padding: 30px 20px;
             margin-top: 50px;
-            border-top: 1px solid rgba(255,255,255,0.08);
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
         }
-        .footer p{
-            font-size: 14px;
-            color: #bfbfd6;
+        .footer p { font-size: 14px; color: #bfbfd6; }
+        .hidden {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1s cubic-bezier(0.2, 0.8, 0.2, 1);
         }
-        
-        
-
-
+        .show { opacity: 1; transform: translateY(0); }
+        @media (max-width: 768px) {
+            .container { width: 90%; padding: 25px; margin: 20px auto; }
+            .hero { flex-direction: column-reverse; text-align: center; gap: 30px; }
+            .hero-text { max-width: 100%; }
+            h1 { font-size: 38px; }
+            h2 { font-size: 18px; }
+            .hero-text p { font-size: 15px; line-height: 1.7; }
+            .hero-image img { width: 200px; height: 250px; }
+            .hero-image::before { width: 220px; height: 270px; }
+            .project-container { flex-direction: column; }
+            .project-card { flex: none; }
+            .contact-links { justify-content: center; }
+            .navbar { padding: 12px 16px; }
+            .nav-links { gap: 14px; flex-wrap: wrap; justify-content: center; }
+            .nav-links a { font-size: 13px; }
+        }
+        @media (max-width: 480px) {
+            h1 { font-size: 30px; }
+            h2 { font-size: 16px; }
+            .hero-text p { font-size: 14px; }
+            .hero-image img { width: 170px; height: 220px; }
+            .hero-image::before { width: 190px; height: 240px; }
+            .project-card { padding: 15px; }
+            .skills-box span { padding: 8px 14px; font-size: 13px; }
+            .contact-links a { padding: 8px 14px; font-size: 13px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .hidden { opacity: 1; transform: none; transition: none; }
+        }
     </style>
 </head>
 <body>
     <nav class="navbar">
-    <h2 class="logo">Eshika</h2>
-    <div class="nav-links">
-        <a href="#home">Home</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
     </nav>
-    <div class="container">
-            <section id="home" class="hero hidden delay-1">
-                <div class="hero-text">
-                    <h1>Eshika Das</h1>
-                    <h2>Aspiring Developer</h2>
-                    <p>I am a passionate Computer Science student with a strong interest in web development and design. I enjoy learning how websites work and continuously experiment with HTML, CSS, and programming concepts to improve my skills. I like turning simple ideas into visually appealing and functional web pages. Along with technical learning, I also focus on improving my problem-solving abilities and logical thinking. I am always curious to explore new technologies, tools, and trends in the field of development, and I aim to grow into a skilled developer who can create meaningful and user-friendly digital experiences.</p>
+    <main class="container">
+        <section id="home" class="hero hidden">
+            <div class="hero-text">
+                <h1>Eshika Das</h1>
+                <h2>Frontend Developer and UI/UX Designer</h2>
+                <p>I am a Computer Science student who enjoys turning ideas into clean, usable web pages and app screens. I design in Figma, build with HTML, CSS and JavaScript, and also work with Python and Java.</p>
+                <div class="contact-links hero-buttons">
+                    <a href="#projects">See my projects</a>
+                    <a href="#contact">Get in touch</a>
                 </div>
+            </div>
+            <div class="hero-image">
+                <img src="./profile.jpeg" alt="Eshika Das">
+            </div>
+        </section>
 
-                <div class="hero-image">
-                    <img src="./profile.jpeg" alt="Profile Photo">
+        <section id="skills" class="hidden">
+            <h3>Skills</h3>
+            <div class="skills-box">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Python</span>
+                <span>Java</span>
+                <span>Figma</span>
+                <span>UI/UX Design</span>
+                <span>Frontend Development</span>
+                <span>Web Design</span>
+                <span>Problem Solving</span>
+            </div>
+        </section>
+
+        <section id="experience" class="hidden">
+            <h3>Experience</h3>
+            <div class="project-container">
+                <div class="project-card">
+                    <h4>UI/UX Designer</h4>
+                    <p>Unified Mentor</p>
+                    <p class="tag">July 2026 – October 2026</p>
                 </div>
-            </section>    
-            <section id="skills" class="hidden delay-2">
-                <h3>Skills</h3>
-                <div class="skills-box">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>Java</span>
-                    <span>UI/UX</span>
-                    <span>Problem Solving</span>
-                    <span>Web Design</span>
+                <div class="project-card">
+                    <h4>Intern</h4>
+                    <p>InternsElite</p>
+                    <p class="tag">July 2026 – October 2026</p>
                 </div>
-                <p>I have a strong foundation in web development and programming. My core skills include HTML, CSS, and Java. I am also developing my problem-solving abilities and exploring UI/UX design to create better user experiences.</p>
-            </section>
-    <section id="projects" class="hidden delay-3">
-    <h3>Projects</h3>
-     <div class="project-container">
+                <div class="project-card">
+                    <h4>Logistics and Operations</h4>
+                    <p>IEEE SBC KIIT</p>
+                </div>
+            </div>
+        </section>
 
-        <div class="project-card hidden delay-1">
-            <h4>Signup Page</h4>
-            <p>Designed a modern signup page using HTML and CSS with clean layout and styling.</p>
-        </div>
+        <section id="projects" class="hidden">
+            <h3>Projects</h3>
+            <div class="project-container">
+                <div class="project-card">
+                    <h4>HomeFeast</h4>
+                    <p>The frontend of an online food service platform.</p>
+                    <p class="tag">Frontend development</p>
+                </div>
+                <div class="project-card">
+                    <h4>EntreSkillHub</h4>
+                    <p>A website that helps you turn your skills into startup ideas by learning from lecture videos.</p>
+                    <p class="tag">Frontend development</p>
+                </div>
+                <div class="project-card">
+                    <h4>Bakery App</h4>
+                    <p>App screens for a bakery, designed in Figma.</p>
+                    <p class="tag">Figma, UI/UX design</p>
+                </div>
+                <div class="project-card">
+                    <h4>Portfolio Website</h4>
+                    <p>This site, built to showcase my skills and work.</p>
+                    <p class="tag">HTML, CSS, JavaScript</p>
+                </div>
+                <div class="project-card">
+                    <h4>Signup Page</h4>
+                    <p>A modern signup page with a clean layout.</p>
+                    <p class="tag">HTML, CSS</p>
+                </div>
+                <div class="project-card">
+                    <h4>Calculator</h4>
+                    <p>A simple calculator interface, built to practise layouts.</p>
+                    <p class="tag">HTML, CSS</p>
+                </div>
+            </div>
+        </section>
 
-        <div class="project-card delay-2">
-            <h4>Calculator</h4>
-            <p>Built a simple calculator interface using HTML and CSS to understand layouts.</p>
-        </div>
+        <section id="contact" class="hidden">
+            <h3>Contact me</h3>
+            <div class="contact-links">
+                <a href="https://mail.google.com/mail/?view=cm&to=eshikad15@gmail.com">Email</a>
+                <a href="https://www.linkedin.com/in/eshika-das-b5041530a" target="_blank">LinkedIn</a>
+            </div>
+        </section>
+    </main>
 
-        <div class="project-card delay-3">
-            <h4>Portfolio Website</h4>
-            <p>Created my own personal portfolio website to showcase my skills and projects.</p>
-        </div>
-
-    </div>
-    <p>I have worked on several beginner-level projects to strengthen my web development skills. These include designing a signup page, building a calculator interface, and creating my own portfolio website. Through these projects, I have improved my understanding of layouts, styling, and user interface design.</p>
-    </section>
-    <section id="contact" class="hidden delay-4">
-    <h3>Contact me</h3>
-     <div class="contact-links">
-        <a href="https://mail.google.com/mail/?view=cm&to=eshikad15@gmail.com">Email</a>
-        <a href="https://www.linkedin.com/in/eshika-das-b5041530a" target="_blank">LinkedIn</a>
-    </div>
-    </section>
-    </div>
+    <footer class="footer">
+        <p>© 2026 Eshika Das | Built with HTML, CSS and JavaScript</p>
+    </footer>
 
     <script>
-    const hiddenElements = document.querySelectorAll(".hidden");
-
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add("show");
-            }
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) entry.target.classList.add("show");
+            });
         });
-    });
-
-    hiddenElements.forEach((el) => observer.observe(el));
+        document.querySelectorAll(".hidden").forEach((el) => observer.observe(el));
     </script>
-    <footer class="footer">
-        <p>© 2026 Eshika Das | Built with HTML & CSS</p>
-    </footer>
 </body>
 </html>
